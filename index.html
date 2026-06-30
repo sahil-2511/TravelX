@@ -1,0 +1,555 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TravelX | Luxury Adventure Travel Agency</title>
+    <meta name="description" content="TravelX crafts premium holiday packages, flights, hotels, visas, insurance, and custom itineraries for luxury, family, adventure, honeymoon, and corporate travel.">
+    <meta name="keywords" content="TravelX, travel agency, holiday packages, visa services, hotels, flights, luxury tours, adventure travel">
+    <meta name="author" content="TravelX">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="TravelX | Luxury Adventure Travel Agency">
+    <meta property="og:description" content="Book trusted holiday packages, hotels, flights, visas, and AI planned trips with TravelX.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://travelx.example.com/">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="TravelX | Luxury Adventure Travel Agency">
+    <meta name="twitter:description" content="Premium holiday planning with packages, visas, hotels, flights, and trusted support.">
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80">
+    <link rel="canonical" href="https://travelx.example.com/">
+    <link rel="preconnect" href="https://cdn.jsdelivr.net">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="preconnect" href="https://images.unsplash.com">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+    <link href="assets/css/styles.css" rel="stylesheet">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "TravelAgency",
+        "name": "TravelX",
+        "url": "https://travelx.example.com/",
+        "logo": "https://travelx.example.com/logo.png",
+        "telephone": "+91-98765-43210",
+        "email": "hello@travelx.example.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "TravelX House, MG Road",
+          "addressLocality": "New Delhi",
+          "addressCountry": "IN"
+        },
+        "sameAs": [
+          "https://www.facebook.com/",
+          "https://www.instagram.com/",
+          "https://www.linkedin.com/"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="loader" aria-label="Loading TravelX"><span></span></div>
+
+    <nav class="navbar navbar-expand-xl fixed-top nav-glass" aria-label="Primary navigation">
+      <div class="container">
+        <a class="navbar-brand brand" href="index.html" aria-label="TravelX home">
+          <span class="brand-mark"><i class="fa-solid fa-plane-departure"></i></span>TravelX
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="pages/destinations.html">Destinations</a></li>
+            <li class="nav-item"><a class="nav-link" href="pages/packages.html">Packages</a></li>
+            <li class="nav-item"><a class="nav-link" href="pages/visa.html">Visa</a></li>
+            <li class="nav-item"><a class="nav-link" href="pages/hotels.html">Hotels</a></li>
+            <li class="nav-item"><a class="nav-link" href="pages/flights.html">Flights</a></li>
+            <li class="nav-item"><a class="nav-link" href="pages/blog.html">Blog</a></li>
+            <li class="nav-item"><a class="nav-link" href="pages/about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="pages/contact.html">Contact</a></li>
+          </ul>
+          <div class="nav-actions">
+            <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode"><i class="fa-solid fa-moon"></i></button>
+            <button class="btn btn-outline-light btn-sm" data-bs-toggle="modal" data-bs-target="#accountModal">Login/Register</button>
+            <a class="btn btn-accent btn-sm" href="pages/booking.html">Book Now</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <header id="home" class="hero">
+      <video class="hero-video" autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1800&q=80">
+        <source src="https://cdn.coverr.co/videos/coverr-a-beautiful-sunset-at-the-beach-1568/1080p.mp4" type="video/mp4">
+      </video>
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <div class="row align-items-end g-4">
+          <div class="col-lg-7 reveal">
+            <span class="eyebrow">Luxury, adventure, and trusted planning</span>
+            <h1>TravelX</h1>
+            <p class="hero-copy">Premium holidays, visa support, flights, hotels, insurance, and custom itineraries for travelers who want the details handled beautifully.</p>
+            <div class="hero-buttons">
+              <a href="pages/packages.html" class="btn btn-accent btn-lg"><i class="fa-solid fa-compass"></i>Explore Packages</a>
+              <a href="pages/contact.html" class="btn btn-light btn-lg"><i class="fa-solid fa-headset"></i>Contact Us</a>
+            </div>
+          </div>
+          <div class="col-lg-5 reveal delay-1">
+            <form class="search-panel glass" id="quickSearch">
+              <label for="heroDestination" class="form-label">Search holiday packages</label>
+              <div class="input-group">
+                <span class="input-group-text"><i class="fa-solid fa-location-dot"></i></span>
+                <input id="heroDestination" class="form-control" type="search" placeholder="Bali, Dubai, Kashmir..." aria-label="Search destination">
+                <button class="btn btn-accent" type="submit">Search</button>
+              </div>
+              <div class="quick-tags">
+                <button type="button">Honeymoon</button>
+                <button type="button">Family</button>
+                <button type="button">Adventure</button>
+                <button type="button">Luxury</button>
+              </div>
+            </form>
+          </div>
+        </div>
+        <div class="stats-grid glass reveal delay-2" aria-label="TravelX statistics">
+          <div><strong data-count="58000">0</strong><span>Happy Customers</span></div>
+          <div><strong data-count="42">0</strong><span>Countries Covered</span></div>
+          <div><strong data-count="12400">0</strong><span>Tours Completed</span></div>
+          <div><strong data-count="14">0</strong><span>Years Experience</span></div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section compact" id="advanced-search">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="eyebrow">Advanced travel search</span>
+            <h2>Find the right trip faster</h2>
+          </div>
+          <form class="filter-grid glass reveal" id="advancedSearch">
+            <input class="form-control" name="destination" placeholder="Destination">
+            <input class="form-control" name="country" placeholder="Country">
+            <input class="form-control" name="state" placeholder="State">
+            <select class="form-select" name="budget"><option>Budget</option><option>Under INR 50,000</option><option>INR 50,000 - INR 1,50,000</option><option>INR 1,50,000+</option></select>
+            <select class="form-select" name="duration"><option>Tour Duration</option><option>3-5 Days</option><option>6-9 Days</option><option>10+ Days</option></select>
+            <input class="form-control" name="month" type="month" aria-label="Travel month">
+            <select class="form-select" name="category"><option>Category</option><option>Honeymoon</option><option>Family</option><option>Solo</option><option>Group</option><option>Adventure</option><option>Spiritual</option><option>Luxury</option></select>
+            <select class="form-select" name="flight"><option>Flight Included?</option><option>Yes</option><option>No</option></select>
+            <select class="form-select" name="hotel"><option>Hotel Rating</option><option>3 Star</option><option>4 Star</option><option>5 Star</option></select>
+            <select class="form-select" name="meal"><option>Meal Plan</option><option>Breakfast</option><option>Half Board</option><option>All Inclusive</option></select>
+            <button class="btn btn-primary-brand" type="submit"><i class="fa-solid fa-magnifying-glass"></i>Search</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="section" id="destinations">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="eyebrow">Popular destinations</span>
+            <h2>Curated escapes across the world</h2>
+          </div>
+          <div class="destination-grid" id="destinationGrid"></div>
+        </div>
+      </section>
+
+      <section class="section alt" id="packages">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="eyebrow">Packages</span>
+            <h2>Ready to book experiences</h2>
+          </div>
+          <div class="row g-4" id="packageGrid"></div>
+        </div>
+      </section>
+
+      <section class="section" id="booking">
+        <div class="container">
+          <div class="row g-4 align-items-start">
+            <div class="col-lg-7 reveal">
+              <div class="panel">
+                <div class="section-heading start">
+                  <span class="eyebrow">Booking system</span>
+                  <h2>Reserve your journey</h2>
+                </div>
+                <form id="bookingForm" class="booking-form">
+                  <div class="row g-3">
+                    <div class="col-md-6"><input class="form-control" required name="name" placeholder="Customer Name"></div>
+                    <div class="col-md-6"><input class="form-control" required type="email" name="email" placeholder="Email"></div>
+                    <div class="col-md-6"><input class="form-control" required type="tel" name="phone" placeholder="Phone"></div>
+                    <div class="col-md-6"><select class="form-select" name="destination" id="bookingDestination"></select></div>
+                    <div class="col-md-6"><input class="form-control" required type="date" name="date" aria-label="Travel date"></div>
+                    <div class="col-6 col-md-3"><input class="form-control booking-count" min="1" value="2" type="number" name="adults" aria-label="Adults"></div>
+                    <div class="col-6 col-md-3"><input class="form-control booking-count" min="0" value="0" type="number" name="children" aria-label="Children"></div>
+                    <div class="col-md-6"><input class="form-control booking-count" min="1" value="1" type="number" name="rooms" aria-label="Rooms"></div>
+                    <div class="col-md-6"><input class="form-control" name="coupon" id="couponCode" placeholder="Coupon Code: TRAVELX10"></div>
+                    <div class="col-12"><textarea class="form-control" rows="4" name="requests" placeholder="Special Requests"></textarea></div>
+                  </div>
+                  <button class="btn btn-accent mt-3" type="submit"><i class="fa-solid fa-lock"></i>Book Now</button>
+                </form>
+              </div>
+            </div>
+            <div class="col-lg-5 reveal delay-1">
+              <aside class="payment-card glass">
+                <h3>Payment Summary</h3>
+                <div class="summary-line"><span>Base Package</span><strong id="basePrice">INR 92,000</strong></div>
+                <div class="summary-line"><span>Rooms</span><strong id="roomPrice">INR 12,000</strong></div>
+                <div class="summary-line"><span>Taxes and Fees</span><strong id="taxPrice">INR 8,320</strong></div>
+                <div class="summary-line discount"><span>Coupon</span><strong id="discountPrice">-INR 0</strong></div>
+                <div class="summary-line total"><span>Total</span><strong id="totalPrice">INR 112,320</strong></div>
+                <div class="payment-icons" aria-label="Supported payment methods">
+                  <span>UPI</span><span>Visa</span><span>Mastercard</span><span>PayPal</span><span>Stripe</span><span>Razorpay</span>
+                </div>
+                <div class="qr-box" id="qrBox">QR</div>
+              </aside>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt" id="hotels">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="eyebrow">Hotels</span>
+            <h2>Stays with verified comfort</h2>
+          </div>
+          <div class="row g-4" id="hotelGrid"></div>
+        </div>
+      </section>
+
+      <section class="section" id="flights">
+        <div class="container">
+          <div class="row g-4 align-items-center">
+            <div class="col-lg-5 reveal">
+              <div class="section-heading start">
+                <span class="eyebrow">Flights</span>
+                <h2>Search fares for every route</h2>
+                <p>Round trip, one way, and multi city flight search with cabin and passenger preferences.</p>
+              </div>
+            </div>
+            <div class="col-lg-7 reveal delay-1">
+              <form class="panel flight-form" id="flightForm">
+                <div class="segmented" role="tablist" aria-label="Flight type">
+                  <button type="button" class="active">Round Trip</button>
+                  <button type="button">One Way</button>
+                  <button type="button">Multi City</button>
+                </div>
+                <div class="row g-3">
+                  <div class="col-md-6"><input class="form-control" placeholder="Departure"></div>
+                  <div class="col-md-6"><input class="form-control" placeholder="Arrival"></div>
+                  <div class="col-md-4"><input class="form-control" type="date" aria-label="Departure date"></div>
+                  <div class="col-md-4"><input class="form-control" type="number" min="1" value="2" aria-label="Passengers"></div>
+                  <div class="col-md-4"><select class="form-select"><option>Economy</option><option>Premium Economy</option><option>Business</option><option>First Class</option></select></div>
+                </div>
+                <button class="btn btn-primary-brand mt-3" type="submit"><i class="fa-solid fa-plane"></i>Search Flights</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt" id="visa">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="eyebrow">Visa services</span>
+            <h2>Country-wise visa guidance</h2>
+          </div>
+          <div class="row g-4" id="visaGrid"></div>
+        </div>
+      </section>
+
+      <section class="section" id="tools">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="eyebrow">Extra tools</span>
+            <h2>Plan smarter before you pay</h2>
+          </div>
+          <div class="tool-grid">
+            <div class="tool-card reveal">
+              <i class="fa-solid fa-wand-magic-sparkles"></i>
+              <h3>AI Trip Planner</h3>
+              <textarea id="aiPrompt" class="form-control" rows="3" placeholder="7 days in Japan with food, culture, and trains"></textarea>
+              <button class="btn btn-primary-brand mt-2" id="aiPlanBtn">Generate Plan</button>
+              <p id="aiPlanResult"></p>
+            </div>
+            <div class="tool-card reveal delay-1">
+              <i class="fa-solid fa-calculator"></i>
+              <h3>Budget Calculator</h3>
+              <input id="budgetPeople" class="form-control" type="number" value="2" min="1" aria-label="People">
+              <input id="budgetDays" class="form-control mt-2" type="number" value="5" min="1" aria-label="Days">
+              <button class="btn btn-primary-brand mt-2" id="budgetBtn">Estimate</button>
+              <p id="budgetResult"></p>
+            </div>
+            <div class="tool-card reveal delay-2">
+              <i class="fa-solid fa-credit-card"></i>
+              <h3>EMI Calculator</h3>
+              <input id="emiAmount" class="form-control" type="number" value="120000" min="1000" aria-label="Amount">
+              <input id="emiMonths" class="form-control mt-2" type="number" value="6" min="1" aria-label="Months">
+              <button class="btn btn-primary-brand mt-2" id="emiBtn">Calculate</button>
+              <p id="emiResult"></p>
+            </div>
+            <div class="tool-card reveal">
+              <i class="fa-solid fa-cloud-sun"></i>
+              <h3>Weather Forecast</h3>
+              <select id="weatherCity" class="form-select"><option>Bali</option><option>Dubai</option><option>Kashmir</option><option>Singapore</option></select>
+              <p id="weatherResult">Bali: 29C, sunny intervals, light breeze.</p>
+            </div>
+            <div class="tool-card reveal delay-1">
+              <i class="fa-solid fa-list-check"></i>
+              <h3>Travel Checklist</h3>
+              <button class="btn btn-primary-brand" id="checklistBtn">Generate</button>
+              <ul id="checklistResult"></ul>
+            </div>
+            <div class="tool-card reveal delay-2">
+              <i class="fa-solid fa-money-bill-transfer"></i>
+              <h3>Currency Converter</h3>
+              <input id="currencyAmount" class="form-control" type="number" value="10000" aria-label="INR amount">
+              <select id="currencyTo" class="form-select mt-2"><option value="USD">USD</option><option value="AED">AED</option><option value="EUR">EUR</option><option value="JPY">JPY</option></select>
+              <p id="currencyResult"></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt" id="insurance">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="eyebrow">Travel insurance</span>
+            <h2>Protection plans for every itinerary</h2>
+          </div>
+          <div class="row g-4">
+            <div class="col-md-4 reveal"><div class="price-plan"><h3>Essential</h3><strong>INR 799</strong><p>Medical cover, baggage delay, emergency support.</p><button class="btn btn-outline-primary">Buy Insurance</button></div></div>
+            <div class="col-md-4 reveal delay-1"><div class="price-plan featured"><h3>Premium</h3><strong>INR 1,499</strong><p>Higher cover, trip cancellation, passport loss assistance.</p><button class="btn btn-accent">Buy Insurance</button></div></div>
+            <div class="col-md-4 reveal delay-2"><div class="price-plan"><h3>Elite</h3><strong>INR 2,499</strong><p>Adventure cover, cruise cover, personal liability.</p><button class="btn btn-outline-primary">Buy Insurance</button></div></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="reviews">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="eyebrow">Customer reviews</span>
+            <h2>Verified traveler stories</h2>
+          </div>
+          <div class="row g-4" id="reviewGrid"></div>
+          <div class="text-center mt-4"><button class="btn btn-primary-brand" data-bs-toggle="modal" data-bs-target="#reviewModal"><i class="fa-solid fa-pen"></i>Write Review</button></div>
+        </div>
+      </section>
+
+      <section class="section alt" id="gallery">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="eyebrow">Photo gallery</span>
+            <h2>Moments worth replaying</h2>
+          </div>
+          <div class="gallery-grid" id="galleryGrid"></div>
+        </div>
+      </section>
+
+      <section class="section" id="account-admin">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="eyebrow">Accounts and admin</span>
+            <h2>Operational dashboards included</h2>
+          </div>
+          <div class="row g-4">
+            <div class="col-lg-6 reveal">
+              <div class="dashboard panel">
+                <h3>User Dashboard</h3>
+                <div class="dashboard-grid">
+                  <span><i class="fa-solid fa-suitcase"></i>Bookings</span>
+                  <span><i class="fa-solid fa-heart"></i>Wishlist</span>
+                  <span><i class="fa-solid fa-bookmark"></i>Saved Packages</span>
+                  <span><i class="fa-solid fa-file-invoice"></i>Invoices</span>
+                  <span><i class="fa-solid fa-user"></i>Profile</span>
+                  <span><i class="fa-solid fa-key"></i>Change Password</span>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-6 reveal delay-1">
+              <div class="dashboard panel">
+                <h3>Admin Panel</h3>
+                <div class="dashboard-grid">
+                  <span><i class="fa-solid fa-chart-line"></i>Analytics</span>
+                  <span><i class="fa-solid fa-route"></i>Manage Packages</span>
+                  <span><i class="fa-solid fa-users"></i>Customers</span>
+                  <span><i class="fa-solid fa-calendar-check"></i>Bookings</span>
+                  <span><i class="fa-solid fa-hotel"></i>Hotels</span>
+                  <span><i class="fa-solid fa-plane"></i>Flights</span>
+                  <span><i class="fa-solid fa-star"></i>Reviews</span>
+                  <span><i class="fa-solid fa-blog"></i>Blog</span>
+                  <span><i class="fa-solid fa-ticket"></i>Coupons</span>
+                  <span><i class="fa-solid fa-user-tie"></i>Employees</span>
+                </div>
+                <div class="chart-bars" aria-label="Revenue chart"><span style="height:42%"></span><span style="height:76%"></span><span style="height:58%"></span><span style="height:92%"></span><span style="height:68%"></span><span style="height:84%"></span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt" id="blog">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="eyebrow">Blog</span>
+            <h2>Guides, visa updates, and travel tips</h2>
+          </div>
+          <div class="row g-4" id="blogGrid"></div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container">
+          <div class="row g-4 align-items-center">
+            <div class="col-lg-6 reveal">
+              <img class="about-img" loading="lazy" src="https://images.unsplash.com/photo-1522199710521-72d69614c702?auto=format&fit=crop&w=1000&q=80" alt="TravelX team planning trips">
+            </div>
+            <div class="col-lg-6 reveal delay-1">
+              <span class="eyebrow">About us</span>
+              <h2>Professional planners with explorer energy</h2>
+              <p>TravelX began with a simple promise: make ambitious travel feel effortless. Our team blends destination expertise, trusted vendors, visa knowledge, and responsive support.</p>
+              <div class="about-points">
+                <span><i class="fa-solid fa-bullseye"></i><strong>Mission</strong>Reliable, personalized travel for every budget.</span>
+                <span><i class="fa-solid fa-eye"></i><strong>Vision</strong>Become the most trusted premium travel partner.</span>
+                <span><i class="fa-solid fa-award"></i><strong>Awards</strong>Top leisure travel agency, verified partner badges.</span>
+                <span><i class="fa-solid fa-certificate"></i><strong>Certificates</strong>IATA aligned process, vendor compliance.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt" id="contact">
+        <div class="container">
+          <div class="row g-4">
+            <div class="col-lg-6 reveal">
+              <div class="section-heading start">
+                <span class="eyebrow">Contact</span>
+                <h2>Talk to a travel consultant</h2>
+              </div>
+              <form class="panel" id="contactForm">
+                <div class="row g-3">
+                  <div class="col-md-6"><input class="form-control" required placeholder="Name"></div>
+                  <div class="col-md-6"><input class="form-control" required type="email" placeholder="Email"></div>
+                  <div class="col-12"><input class="form-control" required placeholder="Phone"></div>
+                  <div class="col-12"><textarea class="form-control" rows="4" required placeholder="Where do you want to go?"></textarea></div>
+                  <div class="col-12"><label class="captcha"><input type="checkbox" required> I am not a robot</label></div>
+                </div>
+                <button class="btn btn-accent mt-3" type="submit">Send Enquiry</button>
+              </form>
+            </div>
+            <div class="col-lg-6 reveal delay-1">
+              <div class="contact-card glass">
+                <iframe title="TravelX office map" loading="lazy" src="https://maps.google.com/maps?q=New%20Delhi&t=&z=11&ie=UTF8&iwloc=&output=embed"></iframe>
+                <div class="contact-list">
+                  <span><i class="fa-brands fa-whatsapp"></i>+91 98765 43210</span>
+                  <span><i class="fa-solid fa-phone"></i>+91 11 4000 2026</span>
+                  <span><i class="fa-solid fa-envelope"></i>hello@travelx.example.com</span>
+                  <span><i class="fa-solid fa-location-dot"></i>TravelX House, MG Road, New Delhi</span>
+                  <span><i class="fa-solid fa-clock"></i>Mon-Sat, 10:00 AM - 7:00 PM</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-3">
+            <a class="brand footer-brand" href="index.html"><span class="brand-mark"><i class="fa-solid fa-plane-departure"></i></span>TravelX</a>
+            <p>Luxury, adventure, trust, and professional service for every journey.</p>
+            <div class="socials">
+              <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+          </div>
+          <div class="col-6 col-lg-2"><h3>Quick Links</h3><a href="pages/packages.html">Packages</a><a href="pages/visa.html">Visa</a><a href="pages/hotels.html">Hotels</a><a href="pages/flights.html">Flights</a></div>
+          <div class="col-6 col-lg-2"><h3>Popular</h3><a href="pages/destinations.html">Maldives</a><a href="pages/destinations.html">Dubai</a><a href="pages/destinations.html">Kashmir</a><a href="pages/destinations.html">Japan</a></div>
+          <div class="col-6 col-lg-2"><h3>More</h3><a href="pages/insurance.html">Insurance</a><a href="pages/gallery.html">Gallery</a><a href="pages/tools.html">Travel Tools</a><a href="pages/contact.html">FAQ</a></div>
+          <div class="col-lg-3">
+            <h3>Newsletter</h3>
+            <form id="newsletterForm" class="newsletter">
+              <input class="form-control" type="email" required placeholder="Email address">
+              <button class="btn btn-accent" type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+            </form>
+            <small>Festival tours, last minute deals, early bird offers, group discounts, cruises, car rentals, local guides, and emergency contacts.</small>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 TravelX. All rights reserved.</span>
+          <span id="recentViewed">Recently viewed: Bali Luxe Escape</span>
+        </div>
+      </div>
+    </footer>
+
+    <div class="floating-actions" aria-label="Quick actions">
+      <a href="https://wa.me/919876543210" class="float-btn whatsapp" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+      <button class="float-btn" id="chatBtn" aria-label="Live chat"><i class="fa-solid fa-comments"></i></button>
+      <button class="float-btn" id="backToTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+    </div>
+
+    <div class="modal fade" id="packageModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-xl modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title fs-4" id="packageModalTitle">Package Details</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body" id="packageModalBody"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="accountModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title fs-4">TravelX Account</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <ul class="nav nav-pills mb-3" role="tablist">
+              <li class="nav-item"><button class="nav-link active" data-bs-toggle="pill" data-bs-target="#loginPane" type="button">Login</button></li>
+              <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#signupPane" type="button">Signup</button></li>
+              <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#forgotPane" type="button">Forgot Password</button></li>
+            </ul>
+            <div class="tab-content">
+              <form class="tab-pane fade show active" id="loginPane"><input class="form-control mb-2" type="email" placeholder="Email"><input class="form-control mb-2" type="password" placeholder="Password"><button class="btn btn-primary-brand w-100">Login</button></form>
+              <form class="tab-pane fade" id="signupPane"><input class="form-control mb-2" placeholder="Full Name"><input class="form-control mb-2" type="email" placeholder="Email"><input class="form-control mb-2" type="password" placeholder="Password"><button class="btn btn-primary-brand w-100">Create Account</button></form>
+              <form class="tab-pane fade" id="forgotPane"><input class="form-control mb-2" type="email" placeholder="Email"><button class="btn btn-primary-brand w-100">Send Reset Link</button></form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="reviewModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header"><h2 class="modal-title fs-4">Write Review</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+          <form class="modal-body" id="reviewForm">
+            <input class="form-control mb-2" required placeholder="Your name">
+            <select class="form-select mb-2"><option>5 Stars</option><option>4 Stars</option><option>3 Stars</option></select>
+            <textarea class="form-control mb-2" rows="4" required placeholder="Share your experience"></textarea>
+            <button class="btn btn-accent w-100">Submit Review</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+      <div id="siteToast" class="toast" role="status" aria-live="polite" aria-atomic="true">
+        <div class="toast-body"></div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
